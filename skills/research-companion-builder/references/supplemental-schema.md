@@ -1,0 +1,13 @@
+# Supplemental plan schema
+
+Use the bundled scripts/build_projects.py generator. Required fields are subject, absolute subject_root/output_root and projects. A project has id/name, scope, sessions (empty for non-course companions), purpose, phase, instructions, starting_prompt, study_context, sources, pending_readings, audit_files and exclusions. Optional continuation_prompt/handoff_template generate local paste tools. Keep names <=50 characters and instructions <8000 Unicode/UTF-16 units.
+
+Supplemental companions own no course slide pages. Declare companion_mode: supplemental_not_course_syllabus. The initial reviewed planning pack may use source_policy.allowed_source_kinds and required_source_kinds containing planning_reference. Each source has a subject_root-relative path, kind, role and reason. Exclude every relevant Books and Past Question Papers directory; enable excluded-content hashes and strict unexpected-reading checks. Do not use this policy for ordinary course projects.
+
+Each generated Study Context.md counts as an upload. Setup/paste/progress files stay outside Upload files. Count future planned sources before adding them. Free capacity is headroom, not approval for unknown papers. Select and review sources, add their exact records, revalidate and refresh. Do not glob unreviewed future literature into the pack.
+
+Use Research Companion Plan.json for the shared two-room supplemental pack. Use Mimi Private Companion Plan.json for the separate private pair. The private policy additionally allows learner_profile and foundation_reference; do not enable these kinds in a shared plan to bypass a disclosure boundary. Both plans still require planning_reference and exclude full books/original papers by path and content hash.
+
+Current reviewed counts are eight uploads per shared room, fifteen for Mimi's Portfolio Lab and fourteen for her Research Studio. Read the fresh validation report rather than relying on these snapshot counts after changes. A source list includes the generated Study Context.md as one upload. Task guides add operational depth without bloating the <8000-character instructions. Capacity is headroom for selected code evidence and primary papers, not a reason to fill slots.
+
+Validate all affected plans, then build. Preserve Study Progress.md. Generated-source edits are protected. These commands affect local folders only, not online projects. Full profile/ratings and personal timetable/compute information must not enter the shared upload list. A shared learning card contains only approved preferences/goals. Keep the private source audit outside shared packs.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Study Companion Builder - Course"
+  short_description: "Build course-focused study and implementation rooms"
+  default_prompt: "Use $study-companion-builder to create or refresh course-focused study companions from my actual course sources. Keep sustained portfolio and dissertation planning in separate companions."

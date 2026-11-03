@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Companion Builder"
+  short_description: "Build separate portfolio and dissertation companions"
+  default_prompt: "Use $research-companion-builder to prepare additional implementation and dissertation companions. Preserve my existing course-focused subject rooms and transfer evidence through short handoffs."

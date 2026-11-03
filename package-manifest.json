@@ -1,0 +1,23 @@
+{
+  "skills/study-companion-builder/SKILL.md": "7f6be5a3cf3efca48f8b15125872fda65b4097966e8f07b1db5d5f9cd3ee7bf4",
+  "skills/study-companion-builder/agents/openai.yaml": "362273d45791514a2917e9d9c5f4401132ba32713009716b9d0ffc0df5e4d222",
+  "skills/study-companion-builder/references/detailed-workflow.md": "beaf0fccb1f8041b22d0f18a8ebf1c15066c3795a451f0c14637f8873215bd6a",
+  "skills/study-companion-builder/references/github-learning-workflow.md": "d73d2b1e81ff90c6185dd4b7a2567d67419f1bff3de4c7ffb08ea775ded4c0a5",
+  "skills/study-companion-builder/references/implementation-and-research.md": "2ae5bf306f72a86b77237302ab3726366967b982f72c1e90641f3e56479e531b",
+  "skills/study-companion-builder/references/plan-schema.md": "90c6260b4ff8be89b4bf5478b8252f3405769b8c894946a9c27cf7c5a098f3c4",
+  "skills/study-companion-builder/references/teaching-contract.md": "a5fde326567d1296553472fa99f487a7eb62921416eb5e9a9987d6886d90ccfa",
+  "skills/study-companion-builder/scripts/build_projects.py": "314279f6ad87bb0600c8825e252b3592e9020d8fcca64ff9492874d5a1963445",
+  "skills/study-companion-builder/scripts/study_builder_app.py": "3028d7007d498057a692db3061cebbb67cbe3139c8cdf565e7b44215c6a47e59",
+  "skills/study-companion-builder/scripts/test_build_projects.py": "b6ac1fb6d0be9c0239cd7c7d68c9f2036ea7e98ccc7f53a50d55ec5c93217e98",
+  "skills/research-companion-builder/SKILL.md": "cd9adc66e6223a7e0e820531d09f02a918901f54caf4aa715ec6a461303caee9",
+  "skills/research-companion-builder/agents/openai.yaml": "26c7453c0d08b3fb4ab04b0d358594bf4b7545d1d313b5d1b7334f2396e5eb89",
+  "skills/research-companion-builder/references/detailed-workflow.md": "b83031d7d1134b78f2361349801d9079be9c60b5b01bee82100ace23b967437d",
+  "skills/research-companion-builder/references/github-learning-workflow.md": "d73d2b1e81ff90c6185dd4b7a2567d67419f1bff3de4c7ffb08ea775ded4c0a5",
+  "skills/research-companion-builder/references/implementation-and-research.md": "d772b3b1ae51c6cb79454a6280a4a7c3aa146e1070f0715a22b6a431f9377d33",
+  "skills/research-companion-builder/references/plan-schema.md": "90c6260b4ff8be89b4bf5478b8252f3405769b8c894946a9c27cf7c5a098f3c4",
+  "skills/research-companion-builder/references/supplemental-schema.md": "b018693c7bca2e8461fc9b0aed85e067948667130ef4e3a232ee03884d380b3d",
+  "skills/research-companion-builder/references/teaching-contract.md": "7b055706ffdb06361ddfd07672b6a24a546c62fadfd18a3c20a5c6d2722b96b4",
+  "skills/research-companion-builder/scripts/build_projects.py": "314279f6ad87bb0600c8825e252b3592e9020d8fcca64ff9492874d5a1963445",
+  "skills/research-companion-builder/scripts/study_builder_app.py": "3028d7007d498057a692db3061cebbb67cbe3139c8cdf565e7b44215c6a47e59",
+  "skills/research-companion-builder/scripts/test_build_projects.py": "b6ac1fb6d0be9c0239cd7c7d68c9f2036ea7e98ccc7f53a50d55ec5c93217e98"
+}
